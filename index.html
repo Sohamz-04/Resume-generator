@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio Website Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Portfolio Website Template Generator</h1>
+    <p>Fill out your details, preview instantly, and download your portfolio!</p>
+  </header>
+
+  <main class="layout">
+    <!-- Left Form -->
+    <section class="form-section">
+      <h2>Enter Your Details</h2>
+      <label>Name <input id="nameInput" placeholder="Your full name" /></label>
+      <label>About You <textarea id="aboutInput" placeholder="Short bio"></textarea></label>
+      <label>Skills (comma separated) <input id="skillsInput" placeholder="HTML, CSS, JavaScript" /></label>
+      <label>GitHub <input id="githubInput" placeholder="https://github.com/username" /></label>
+      <label>LinkedIn <input id="linkedinInput" placeholder="https://linkedin.com/in/username" /></label>
+      <label>Twitter <input id="twitterInput" placeholder="https://twitter.com/username" /></label>
+      
+      <div class="buttons">
+        <button id="previewBtn">Preview Portfolio</button>
+        <button id="downloadBtn">Download HTML</button>
+      </div>
+    </section>
+
+    <!-- Right Preview -->
+    <section class="preview-section">
+      <h2>Live Preview</h2>
+      <iframe id="previewFrame"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <small>Made with ❤️ — Client-side Portfolio Generator</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
